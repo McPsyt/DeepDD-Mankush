@@ -2,8 +2,12 @@
 
 ## Setup
 
-    python -m venv .venv && source .venv/bin/activate
+Use Python 3.12.
+
+    python3.12 -m venv .venv && source .venv/bin/activate
     pip install -r requirements.txt
+
+Data is not included. Put it in `data/` before running.
 
 ## Layout
 `src/comp401/` =  loaders, features, labels, detectors, prediction, and evaluation 
