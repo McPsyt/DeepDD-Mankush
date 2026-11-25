@@ -10,8 +10,10 @@ Use Python 3.12.
 Data is not included. Put it in `data/` before running.
 
 ## Layout
-`src/comp401/` =  loaders, features, labels, detectors, prediction, and evaluation 
-`scripts/prepare/` = data export and feature building |
+`src/comp401/` =  loaders, features, labels, detectors, prediction, and evaluation
+
+`scripts/prepare/` = data export and feature building
+
 `scripts/analysis/` = anomaly detection, prediction, and EMA associations
 
 ## Input format
