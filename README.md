@@ -1,5 +1,7 @@
 # COMP 401 Project
 
+Local experiments are undergoing a privacy audit to strip restricted clinical outputs and metadata; sanitized code will be pushed in by December 14, 2026.
+
 ## Setup
 
 Use Python 3.12.
